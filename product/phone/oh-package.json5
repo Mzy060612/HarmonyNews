@@ -1,0 +1,15 @@
+{
+  "name": "phone",
+  "version": "1.0.0",
+  "description": "Please describe the basic information.",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {
+    "@ohos/common": "file:../../common",
+    "@ohos/live": "file:../../features/live",
+    "@ohos/news": "file:../../features/news",
+    "@ohos/personal": "file:../../features/personal",
+    "@ohos/vedio": "file:../../features/vedio",
+  }
+}

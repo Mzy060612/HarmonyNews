@@ -1,0 +1,11 @@
+{
+  "app": {
+    "bundleName": "com.example.newssolutiondemo",
+    "patchVersionCode": 2000508,
+    "versionCode": 1000000
+  },
+  "module": {
+    "name": "phone",
+    "type": "hotreload"
+  }
+}

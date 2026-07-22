@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "NewsSolutionDemo"
+    },
+    {
+      "name": "agcit_huawei_NewsSolutionDemo",
+      "value": "1.0.0"
+    },
+    {
+      "name": "agcittype_huawei_NewsSolutionDemo",
+      "value": "industryTemplate"
+    }
+  ]
+}

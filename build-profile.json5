@@ -1,0 +1,59 @@
+{
+  "app": {
+    "signingConfigs": [],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "5.0.1(13)",
+        "runtimeOS": "HarmonyOS"
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "phone",
+      "srcPath": "./product/phone",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "news",
+      "srcPath": "./features/news",
+    },
+    {
+      "name": "vedio",
+      "srcPath": "./features/vedio",
+    },
+    {
+      "name": "live",
+      "srcPath": "./features/live",
+    },
+    {
+      "name": "personal",
+      "srcPath": "./features/personal",
+    },
+    {
+      "name": "service",
+      "srcPath": "./features/service",
+    },
+    {
+      "name": "common",
+      "srcPath": "./common",
+    }
+  ]
+}

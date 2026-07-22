@@ -1,0 +1,35 @@
+<!--
+  - Copyright (c) 2025 Huawei Device Co., Ltd.
+  - Licensed under the Apache License, Version 2.0 (the "License");
+  - you may not use this file except in compliance with the License.
+  - You may obtain a copy of the License at
+  -
+  -     http://www.apache.org/licenses/LICENSE-2.0
+  -
+  - Unless required by applicable law or agreed to in writing, software
+  - distributed under the License is distributed on an "AS IS" BASIS,
+  - WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  - See the License for the specific language governing permissions and
+  - limitations under the License.
+  -->
+
+<svg width="24.000000" height="24.000000" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>
+			Created with Pixso.
+	</desc>
+	<defs>
+		<clipPath id="clip34_8479">
+			<rect width="24.000000" height="24.000000" fill="white" fill-opacity="0"/>
+		</clipPath>
+	</defs>
+	<g clip-path="url(#clip34_8479)">
+		<g opacity="0.000000"/>
+		<mask id="mask34_8483" mask-type="alpha" maskUnits="userSpaceOnUse" x="0.000000" y="0.000000" width="24.000000" height="24.000000">
+			<rect width="24.000000" height="24.000000" fill="#FFFFFF" fill-opacity="1.000000"/>
+			<path d="M18 11.26C18.2 11.26 18.38 11.33 18.52 11.47C18.66 11.61 18.73 11.79 18.73 12C18.73 12.2 18.66 12.38 18.52 12.53C18.38 12.67 18.2 12.74 18 12.74L12.73 12.74L12.73 18C12.73 18.2 12.66 18.38 12.52 18.53C12.38 18.67 12.2 18.74 12 18.74C11.79 18.74 11.61 18.67 11.46 18.53C11.32 18.38 11.25 18.2 11.25 18L11.25 12.74L6 12.74C5.79 12.74 5.61 12.67 5.46 12.53C5.32 12.38 5.25 12.2 5.25 12C5.25 11.79 5.32 11.61 5.46 11.47C5.61 11.33 5.79 11.26 6 11.26L11.25 11.26L11.25 6C11.25 5.79 11.32 5.61 11.46 5.47C11.61 5.33 11.79 5.26 12 5.26C12.2 5.26 12.38 5.33 12.52 5.47C12.66 5.61 12.73 5.79 12.73 6L12.73 11.26L18 11.26Z" fill="#000000" fill-opacity="1.000000" fill-rule="nonzero"/>
+		</mask>
+		<g mask="url(#mask34_8483)">
+			<path d="M12 1.01C10 1.01 8.15 1.5 6.47 2.47C4.79 3.46 3.46 4.79 2.47 6.47C1.5 8.16 1 10 1 12C1 13.98 1.5 15.82 2.47 17.51C3.46 19.19 4.8 20.53 6.48 21.52C8.17 22.5 10.01 22.99 12 22.99C13.98 22.99 15.82 22.5 17.5 21.52C19.19 20.53 20.53 19.19 21.51 17.51C22.5 15.82 22.98 13.98 22.98 12C22.98 10 22.5 8.16 21.51 6.47C20.53 4.79 19.19 3.46 17.51 2.47C15.83 1.5 14 1.01 12 1.01Z" fill="#E84026" fill-opacity="1.000000" fill-rule="nonzero"/>
+		</g>
+	</g>
+</svg>
