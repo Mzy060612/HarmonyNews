@@ -15,7 +15,7 @@
 import { BreakpointSystem, StyleConstants, BreakpointConstants } from '@ohos/common';
 import { Live } from '@ohos/live';
 import { AllClass, Comment,  NewsContent, PullToRefreshNews } from '@ohos/news';
-import { MyComment, Personal } from '@ohos/personal';
+import { MyComment, Personal, About, Settings } from '@ohos/personal';
 import { Vedio, VideoPlayer } from '@ohos/vedio';
 import { PageConstants } from '../constants/PageConstants';
 import { buttonInfo, ButtonInfoModel } from '../viewmodel/MainPageData';
@@ -106,6 +106,10 @@ struct MainPage {
       MyComment()
     }else if (name === "PullToRefreshNews") {
       PullToRefreshNews()
+    }else if (name === "About") {
+      About()
+    }else if (name === "Settings") {
+      Settings()
     }
   }
 

@@ -14,6 +14,7 @@
  */
 import { StyleConstants } from '@ohos/common';
 import { QuitLoginDialog } from '../viewmodel/QuitLoginDialog';
+import { promptAction } from '@kit.ArkUI';
 
 @Entry
 @Component
@@ -116,6 +117,9 @@ export struct Personal {
             .fontWeight(FontWeight.Medium)
             .fontSize(14)
         }
+        .onClick(() => {
+          promptAction.showToast({ message: '功能开发中', duration: 2000 });
+        })
 
         Column({ space: 5 }) {
           Image($r('app.media.ic_history'))
@@ -126,6 +130,9 @@ export struct Personal {
             .fontWeight(FontWeight.Medium)
             .fontSize(14)
         }
+        .onClick(() => {
+          promptAction.showToast({ message: '功能开发中', duration: 2000 });
+        })
 
         Column({ space: 5 }) {
           Image($r('app.media.ic_comment'))
@@ -149,6 +156,9 @@ export struct Personal {
             .fontWeight(FontWeight.Medium)
             .fontSize(14)
         }
+        .onClick(() => {
+          promptAction.showToast({ message: '功能开发中', duration: 2000 });
+        })
       }
       .width(StyleConstants.FULL_WIDTH)
       .height('60vp')
@@ -175,6 +185,9 @@ export struct Personal {
       .justifyContent(FlexAlign.Center)
       .backgroundColor('#ff66ecd2')
       .borderRadius('6')
+      .onClick(() => {
+        promptAction.showToast({ message: '功能开发中', duration: 2000 });
+      })
 
       Row() {
         Text('我要报料')
@@ -185,6 +198,9 @@ export struct Personal {
       .align(Alignment.Center)
       .backgroundColor('#fff3b568')
       .borderRadius('6')
+      .onClick(() => {
+        promptAction.showToast({ message: '功能开发中', duration: 2000 });
+      })
     }
     .height('140vp')
     .margin({ left: '6vp', right: '6vp' })
@@ -220,6 +236,9 @@ export struct Personal {
           }
         }
         .margin({top:'12px'})
+        .onClick(() => {
+          promptAction.showToast({ message: '功能开发中', duration: 2000 });
+        })
         Divider().strokeWidth(0.5).margin({top:2})
       }
       .height(44)
@@ -242,6 +261,9 @@ export struct Personal {
           }
         }
         .margin({top:'12px'})
+        .onClick(() => {
+          promptAction.showToast({ message: '功能开发中', duration: 2000 });
+        })
         Divider().strokeWidth(0.5).margin({top:2})
       }
       .height(44)
@@ -264,6 +286,9 @@ export struct Personal {
           }
         }
         .margin({top:'12px'})
+        .onClick(() => {
+          promptAction.showToast({ message: '功能开发中', duration: 2000 });
+        })
 
         Divider().strokeWidth(0.5).margin({top:2})
       }
@@ -287,6 +312,9 @@ export struct Personal {
           }
         }
         .margin({top:'12px'})
+        .onClick(() => {
+          promptAction.showToast({ message: '功能开发中', duration: 2000 });
+        })
 
         Divider().strokeWidth(0.5).margin({top:2})
       }
@@ -310,6 +338,9 @@ export struct Personal {
           }
         }
         .margin({top:'12px'})
+        .onClick(() => {
+          promptAction.showToast({ message: '功能开发中', duration: 2000 });
+        })
 
         Divider().strokeWidth(0.5).margin({top:2})
       }
@@ -333,6 +364,9 @@ export struct Personal {
           }
         }
         .margin({top:'12px'})
+        .onClick(() => {
+          this.pageStack.pushPathByName("About", null)
+        })
 
         Divider().strokeWidth(0.8).margin({top:2})
       }
@@ -355,6 +389,9 @@ export struct Personal {
         }
       }
       .margin({top:'12px'})
+      .onClick(() => {
+        this.pageStack.pushPathByName("Settings", null)
+      })
     }
     .height(308)
     .padding(14)
